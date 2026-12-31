@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Chaitu | 2027</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+  background:#080516;
+  color:white;
+  font-family:Georgia,serif;
+  overflow-x:hidden;
+  text-align:center;
+}
+
+#stars{
+ position:fixed;
+ inset:0;
+ z-index:-1;
+ background:
+ radial-gradient(circle at 20% 30%,#41206c 0%,transparent 35%),
+ radial-gradient(circle at 80% 70%,#321052 0%,transparent 40%),
+ #080516;
+}
+
+.star{
+ position:absolute;
+ background:white;
+ border-radius:50%;
+ animation:twinkle 3s infinite alternate;
+}
+
+@keyframes twinkle{
+ from{opacity:.15;transform:scale(.7)}
+ to{opacity:1;transform:scale(1.5)}
+}
+
+section{
+ min-height:100vh;
+ padding:65px 20px;
+ display:flex;
+ flex-direction:column;
+ justify-content:center;
+ align-items:center;
+}
+
+h1{
+ font-size:clamp(35px,9vw,65px);
+ color:#f5b8ff;
+ text-shadow:0 0 25px #c15cff;
+}
+
+h2{
+ color:#f5b8ff;
+ margin-bottom:20px;
+ font-size:30px;
+}
+
+p{
+ max-width:600px;
+ line-height:1.8;
+ color:#e5d8ef;
+ font-size:17px;
+}
+
+.small{
+ letter-spacing:4px;
+ font-size:11px;
+ color:#d3a4ff;
+ margin-bottom:20px;
+}
+
+button{
+ background:linear-gradient(120deg,#9e4be8,#e35aa8);
+ border:1px solid #eac5ff;
+ color:white;
+ padding:15px 28px;
+ border-radius:30px;
+ font-size:15px;
+ margin-top:30px;
+ cursor:pointer;
+ box-shadow:0 0 25px #9e4be8;
+}
+
+button:active{transform:scale(.95)}
+
+.hidden{display:none!important}
+
+.line{
+ width:70px;
+ height:2px;
+ background:#e8aaff;
+ margin:25px auto;
+}
+
+.card{
+ background:rgba(255,255,255,.055);
+ border:1px solid rgba(225,175,255,.3);
+ border-radius:20px;
+ padding:30px 22px;
+ max-width:550px;
+ width:100%;
+ margin-top:25px;
+ box-shadow:0 0 30px rgba(190,100,255,.1);
+}
+
+.emoji{font-size:45px;margin-bottom:20px}
+
+.glow{
+ animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+ from{text-shadow:0 0 10px #bd65ff}
+ to{text-shadow:0 0 35px #ff8ad8}
+}
+
+footer{
+ padding:25px;
+ color:#9c85ae;
+ font-size:12px;
+}
+
+#fireworks{
+ position:fixed;
+ inset:0;
+ pointer-events:none;
+ z-index:10;
+}
+
+@keyframes appear{
+ from{opacity:0;transform:translateY(20px)}
+ to{opacity:1;transform:translateY(0)}
+}
+
+section>*{
+ animation:appear 1.2s ease both;
+}
+</style>
+</head>
+
+<body>
+
+<div id="stars"></div>
+<canvas id="fireworks"></canvas>
+
+<section id="home">
+ <div class="small">A LITTLE SOMETHING FOR SOMEONE SPECIAL</div>
+ <h1 class="glow">CHAITU ✨</h1>
+ <div class="line"></div>
+ <p>
+ Not every beautiful story needs a perfect beginning...
+ Some stories simply begin with a beautiful person.
+ </p>
+ <button onclick="start()">Open Your Little Universe ✨</button>
+</section>
+
+<section id="story" class="hidden">
+ <div class="small">CHAPTER 01</div>
+ <h2>Our Unwritten Chapter</h2>
+ <div class="emoji">🌙</div>
+ <p>
+ काही लोक आयुष्यात येतात आणि नकळत आपल्या
+ दिवसांचा एक सुंदर भाग बनतात.
+
+ Chaitu, आपल्या friendship मधल्या प्रत्येक
+ छोट्या गोष्टीला एक वेगळीच जागा आहे.
+ 
+ Not every moment needs a photograph.
+ Some moments stay in the heart forever. ❤️
+ </p>
+ <button onclick="next('story','memories')">Continue Our Story →</button>
+</section>
+
+<section id="memories" class="hidden">
+ <div class="small">CHAPTER 02</div>
+ <h2>Little Things, Big Memories</h2>
+ <div class="card">
+  <div class="emoji">💫</div>
+  <p>
+  Random conversations...
+  Unexpected smiles...
+  Silly talks...
+  And those little moments that make an ordinary day special.
+  </p>
+ </div>
+ <div class="card">
+  <div class="emoji">🫂</div>
+  <p>
+  कधी कितीही दिवस गेले तरी
+  काही माणसांची जागा बदलत नाही.
+  And you are one of those people, Chaitu.
+  </p>
+ </div>
+ <button onclick="next('memories','letter')">One Last Thing 💌</button>
+</section>
+
+<section id="letter" class="hidden">
+ <div class="small">A LETTER FROM MY HEART</div>
+ <h2>Dear Chaitu ❤️</h2>
+ <div class="card">
+ <p>
+ Before this new year begins, I just want to say something...
+
+ Thank you for being a part of my journey.
+
+ आयुष्यात पुढे कितीही नवीन लोक भेटले,
+ कितीही नवीन गोष्टी घडल्या,
+ तरी आपल्या friendship मधले हे छोटे छोटे क्षण
+ नेहमी खास राहतील.
+
+ I don't know what the future holds,
+ but I genuinely wish that you get all the happiness,
+ success and peace you deserve.
+
+ कधी हसत राहा, कधी स्वप्न पूर्ण करत राहा,
+ आणि स्वतःवर विश्वास ठेव.
+
+ You deserve beautiful things in life.
+
+ <br><br>
+ With lots of good wishes,<br>
+ Your Bestie ❤️
+ </p>
+ </div>
+ <button onclick="next('letter','final')">Open The Final Surprise 🎁</button>
+</section>
+
+<section id="final" class="hidden">
+ <div class="small">A NEW CHAPTER BEGINS</div>
+ <div class="emoji">🎆</div>
+ <h1 class="glow">HAPPY NEW YEAR</h1>
+ <h2>2027, Chaitu!</h2>
+ <div class="line"></div>
+ <p>
+ नवीन वर्षात तुझ्या प्रत्येक स्वप्नाला नवी दिशा मिळो.
+
+ May your days be brighter,
+ your smile be wider,
+ and your dreams come true.
+
+ <br><br>
+ New year. New memories.
+ Same beautiful friendship. ❤️
+ </p>
+ <button onclick="celebrate()">Celebrate 2027 🎇</button>
+ <p id="finalMessage" style="margin-top:30px"></p>
+</section>
+
+<footer>
+ Made with care • A little universe for Chaitu ❤️
+</footer>
+
+<script>
+const starBox=document.getElementById("stars");
+
+for(let i=0;i<100;i++){
+ let s=document.createElement("div");
+ s.className="star";
+ s.style.left=Math.random()*100+"%";
+ s.style.top=Math.random()*100+"%";
+ let size=Math.random()*3+1;
+ s.style.width=size+"px";
+ s.style.height=size+"px";
+ s.style.animationDelay=Math.random()*3+"s";
+ starBox.appendChild(s);
+}
+
+function start(){
+ document.getElementById("home").classList.add("hidden");
+ document.getElementById("story").classList.remove("hidden");
+ window.scrollTo(0,0);
+}
+
+function next(a,b){
+ document.getElementById(a).classList.add("hidden");
+ document.getElementById(b).classList.remove("hidden");
+ window.scrollTo(0,0);
+}
+
+function celebrate(){
+ let msg=document.getElementById("finalMessage");
+ msg.innerHTML="✨ Here's to a beautiful 2027, Chaitu! ❤️";
+ fireworks();
+}
+
+const canvas=document.getElementById("fireworks");
+const ctx=canvas.getContext("2d");
+let particles=[];
+
+function resize(){
+ canvas.width=innerWidth;
+ canvas.height=innerHeight;
+}
+resize();
+window.addEventListener("resize",resize);
+
+function fireworks(){
+ for(let j=0;j<7;j++){
+  let x=Math.random()*canvas.width;
+  let y=Math.random()*canvas.height*.7;
+  for(let i=0;i<45;i++){
+   let angle=Math.random()*Math.PI*2;
+   let speed=Math.random()*5+1;
+   particles.push({
+    x,y,
+    vx:Math.cos(angle)*speed,
+    vy:Math.sin(angle)*speed,
+    life:90,
+    color:["#ff8ad8","#d6a5ff","#ffe49b","#ffffff"][Math.floor(Math.random()*4)]
+   });
+  }
+ }
+}
+
+function animate(){
+ ctx.clearRect(0,0,canvas.width,canvas.height);
+ particles.forEach((p,i)=>{
+  p.x+=p.vx;
+  p.y+=p.vy;
+  p.vy+=.025;
+  p.life--;
+  ctx.globalAlpha=Math.max(0,p.life/90);
+  ctx.fillStyle=p.color;
+  ctx.beginPath();
+  ctx.arc(p.x,p.y,2,0,Math.PI*2);
+  ctx.fill();
+  if(p.life<=0)particles.splice(i,1);
+ });
+ ctx.globalAlpha=1;
+ requestAnimationFrame(animate);
+}
+animate();
+</script>
+</body>
+</html>
